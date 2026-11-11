@@ -36,7 +36,7 @@ public sealed partial class AlertLevelDetail
 
     //DS14-start
     /// <summary>
-    /// What is announced upon this alert level change. Can be a localized string.
+    /// Можно ли вызвать эвак в этот код.
     /// </summary>
     [DataField("callEvacBlocker")] public bool CallEvacBlocker { get; private set; } = false;
     //DS14-end
